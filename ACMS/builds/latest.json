@@ -1,23 +1,23 @@
 {
-  "version": "6.3.4",
-  "sourceCommit": "b48ff9c4130b0ce659679b887ddd73f1369754f6",
-  "buildRun": "https://github.com/sushantpawar84/acms/actions/runs/51084227624/attempts/3",
-  "publishedAt": "2026-12-22T14:49:12.786929+00:00",
+  "version": "6.3.5",
+  "sourceCommit": "597ec3750a8774e5e9e48da652cd382fc8e468ca",
+  "buildRun": "https://github.com/sushantpawar84/acms/actions/runs/51553263881/attempts/1",
+  "publishedAt": "2026-12-24T09:16:20.604602+00:00",
   "packages": [
     {
       "platform": "windows",
-      "file": "ACMS_6.3.4_windows.zip",
-      "sha256": "e13238468bcb8910a5d3ce23a97d0d0344e133704d5e75c6c38c991b1fa1f943"
+      "file": "ACMS_6.3.5_windows.zip",
+      "sha256": "e25e57ea1796b1ccea6e7dda15e194189d3ab435568f94cde3003408656edfe8"
     },
     {
       "platform": "macos_arm64",
-      "file": "ACMS_6.3.4_macos_arm64.zip",
-      "sha256": "cdc3791598781125ceb6486dbc520aadbf09c86ff305718490f86cfde61ffe4d"
+      "file": "ACMS_6.3.5_macos_arm64.zip",
+      "sha256": "fd201761a6bf43e1aeaf1087d35cc6a9ea3ae500b589d6d2a303e279da7d9da8"
     },
     {
       "platform": "macos_x86_64",
-      "file": "ACMS_6.3.4_macos_x86_64.zip",
-      "sha256": "d43ccfc3c69fb721edb539a443740c16adb58660c83756e6b18fce975b2ee8de"
+      "file": "ACMS_6.3.5_macos_x86_64.zip",
+      "sha256": "0f17267eeef5f0cf17863efa530eef8e3be1180ff9869ba5e1ffc35e113dfb85"
     }
   ]
 }
