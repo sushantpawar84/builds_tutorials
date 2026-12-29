@@ -1,0 +1,23 @@
+{
+  "version": "6.3.8",
+  "sourceCommit": "597ec3750a8774e5e9e48da652cd382fc8e468ca",
+  "buildRun": "https://github.com/sushantpawar84/acms/actions/runs/51816689584/attempts/1",
+  "publishedAt": "2026-12-25T16:47:48.008383+00:00",
+  "packages": [
+    {
+      "platform": "windows",
+      "file": "ACMS_6.3.8_windows.zip",
+      "sha256": "337bb29824141cf6b868671dc437017edd716f90691d375d15911f1bf4ecc150"
+    },
+    {
+      "platform": "macos_arm64",
+      "file": "ACMS_6.3.8_macos_arm64.zip",
+      "sha256": "a5a04c1c86cf1526dbd065346a54627b483ba86a34219de68381da015a2b0a10"
+    },
+    {
+      "platform": "macos_x86_64",
+      "file": "ACMS_6.3.8_macos_x86_64.zip",
+      "sha256": "487f86848b2657d8a5cdacce5b3a91db94c3babe34ceecc810e2faf3a8500b71"
+    }
+  ]
+}
